@@ -1,4 +1,4 @@
-# KIRO — Personal Dashboard
+# Personal Dashboard
 
 Dashboard pribadi untuk membantu fokus dan produktivitas, dibuat dengan HTML, CSS, dan JavaScript murni (tanpa framework).
 
